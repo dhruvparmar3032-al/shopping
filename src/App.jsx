@@ -7,13 +7,13 @@ import Shop from "./Pages/Shop";
 import Collection from "./Pages/Collection";
 import AboutUs from "./Compoents/Home/AboutUs";
 import ContectPage from "./Compoents/Home/ContectPage";
-import Navbar from "./Layout/NavBar";
+import NavBar from "./Layout/NavBar";
 
 
 const App = () => {
   return (
     <>
-      <Navbar />
+     <NavBar />
       <Routes>
         <Route>
           <Route path="/" element={<Home />} />
@@ -22,7 +22,7 @@ const App = () => {
           <Route path="/shop/:collection" element={<Shop/>}></Route>
           <Route path="/product/:id" element={<Product />} />
           <Route path="/about" element={<AboutUs/>}></Route>
-          <Route path="/contact" element={<ContectPage/>}></Route>
+          <Route path="/Contect" element={<ContectPage/>}></Route>
         </Route>
       </Routes>
        

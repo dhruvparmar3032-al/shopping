@@ -1,18 +1,19 @@
 import { Route, Routes } from "react-router-dom";
-import Navbar from "./Layout/Navbar";
+
 import Home from "./Pages/Home";
 import Product from "./Pages/Product";
 import Footer from "./Layout/Footer";
 import Shop from "./Pages/Shop";
 import Collection from "./Pages/Collection";
 import AboutUs from "./Compoents/Home/AboutUs";
-import ContactPage from "./Compoents/Home/ContectPage";
+import ContectPage from "./Compoents/Home/ContectPage";
+import Navbar from "./Layout/NavBar";
 
 
 const App = () => {
   return (
     <>
-      <Navbar/>
+      <Navbar />
       <Routes>
         <Route>
           <Route path="/" element={<Home />} />
@@ -21,7 +22,7 @@ const App = () => {
           <Route path="/shop/:collection" element={<Shop/>}></Route>
           <Route path="/product/:id" element={<Product />} />
           <Route path="/about" element={<AboutUs/>}></Route>
-          <Route path="/contact" element={<ContactPage/>}></Route>
+          <Route path="/contact" element={<ContectPage/>}></Route>
         </Route>
       </Routes>
        
